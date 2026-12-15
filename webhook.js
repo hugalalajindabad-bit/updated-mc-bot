@@ -46,7 +46,7 @@ async function getPeerPings(excludeNode) {
 
 
 async function updateServerStatus(data) {
-  const {
+/*  const {
     online = false,
     playerCount = 0,
     maxPlayers = 0,
@@ -153,7 +153,7 @@ async function updateServerStatus(data) {
     );
 
     return false;
-  }
+  }*/
 }
 
 
