@@ -5,7 +5,7 @@ const webhookURL = process.env.DISCORD_WEBHOOK_URL;
 const messageID = "1568947127172862044";
 
 async function getPeerPings(excludeNode) {
-  return true;
+  
   try {
     const { data } = await axios.get(
       `${webhookURL}/messages/${messageID}`
